@@ -1,0 +1,25 @@
+# KiCad local/session files
+*.kicad_prl
+fp-info-cache
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_sch-before-*
+*.kicad_pcb-bak
+
+# Python/cache files
+__pycache__/
+*.py[cod]
+
+# Generated exports and reports
+export/
+*.rpt
+*.net
+*.svg
+*.png
+*.pdf
+
+# OS/editor noise
+.DS_Store
+*~
+*.swp

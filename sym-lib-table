@@ -1,0 +1,15 @@
+(sym_lib_table
+  (lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/lib/espressif/Espressif.kicad_sym")(options "")(descr "Official Espressif KiCad symbols copied into this project"))
+  (lib (name "Connector")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Connector.kicad_sym")(options "")(descr "KiCad official connector symbols used by the MCU USB block"))
+  (lib (name "Connector_Generic")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Connector_Generic.kicad_sym")(options "")(descr "KiCad official generic connector symbols used by the 2x16 header"))
+  (lib (name "Device")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Device.kicad_sym")(options "")(descr "KiCad official passives, TVS diodes, crystals, and jumpers"))
+  (lib (name "Interface_USB")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Interface_USB.kicad_sym")(options "")(descr "KiCad official USB interface symbols used by CP2102N"))
+  (lib (name "LED")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/LED.kicad_sym")(options "")(descr "KiCad official LED symbols used by WS2812B"))
+  (lib (name "Switch")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Switch.kicad_sym")(options "")(descr "KiCad official switch symbols used by BOOT and RESET"))
+  (lib (name "Transistor_BJT")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Transistor_BJT.kicad_sym")(options "")(descr "KiCad official BJT symbols used by the auto-program circuit"))
+  (lib (name "Transistor_FET")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Transistor_FET.kicad_sym")(options "")(descr "KiCad official MOSFET symbols used by the RGB level shifter"))
+  (lib (name "ATM90E36")(type "KiCad")(uri "${KIPRJMOD}/lib/atm90e36/ATM90E36.kicad_sym")(options "")(descr "ATM90E36A-AU-R imported from EasyEDA/LCSC C481363"))
+  (lib (name "power")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/power.kicad_sym")(options "")(descr "KiCad official power symbols"))
+  (lib (name "Converter_ACDC")(type "KiCad")(uri "${KICAD9_SYMBOL_DIR}/Converter_ACDC.kicad_sym")(options "")(descr "KiCad official AC/DC converter symbols used by HLK-20M12"))
+
+)
